@@ -18,9 +18,9 @@ Accept **TON (The Open Network)** payments directly into your own non-custodial 
 
 ---
 
-## TonPay Pro ($29 Lifetime)
+## 🎉 TonPay Pro (~~$29~~ → $4.90 Lifetime — New Year 2027 Sale)
 
-Upgrade at **https://pulsecart-site.vercel.app/#tonpay** (instant automated TON / USDT TRC20 checkout):
+Upgrade at **https://pulsecart-site.vercel.app/#tonpay** (instant automated TON / USDT TRC20 checkout — also check out **$2.90 Pro DevTools** at [pulsecart-site.vercel.app/#devtools](https://pulsecart-site.vercel.app/#devtools)):
 
 - **Direct USDT (TRC20) Gateway:** Automatic TronGrid verification with unique 4-decimal micro-cent order matching.
 - **Auto Crypto Checkout Discount (%):** Automatically incentivize customers to pay with TON or USDT.
